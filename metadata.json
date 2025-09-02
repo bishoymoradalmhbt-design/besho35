@@ -1,0 +1,5 @@
+{
+  "name": "Eklesia - الشبكة الاجتماعية المسيحية",
+  "description": "A Christian social network application with user profiles, posts, friend requests, and an admin panel. Built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
